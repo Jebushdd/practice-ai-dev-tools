@@ -1,0 +1,4 @@
+Django==4.2  # Replace with the latest stable version for Python 3.12 if needed
+gunicorn==20.1.0  # No need to update, gunicorn supports a wide range of Python versions
+whitenoise==6.2.0  # Ensure this is compatible with Django and Python 3.12
+django-crispy-forms==1.14.0  # Replace with the latest stable version for Python 3.12 if needed
